@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Merchant Dashboard | Mosaic Goods Market</title>
+    <meta name="description" content="Merchant dashboard concept for Mosaic Goods Market, showing full-stack e-commerce operations." />
+    <link rel="icon" href="assets/mosaic-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><a class="brand-link" href="index.html"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /></a><nav class="desktop-nav"><a href="shop.html" data-page="shop.html">Shop</a><a href="product.html" data-page="product.html">Featured</a><a href="checkout.html" data-page="checkout.html">Checkout</a><a href="account.html" data-page="account.html">Account</a><a href="dashboard.html" data-page="dashboard.html">Dashboard</a></nav><a class="cart-button" href="checkout.html"><span>Cart</span><b class="cart-count" data-cart-count>3</b></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button></header>
+    <aside class="mobile-menu" data-mobile-menu><nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Featured</a><a href="checkout.html">Checkout</a><a href="account.html">Account</a><a href="dashboard.html">Dashboard</a></nav><p>Merchant operations UI for orders, inventory, campaigns, and customer follow-up.</p></aside>
+
+    <main>
+      <section class="hero">
+        <div class="section-inner">
+          <p class="eyebrow" data-reveal>Merchant operations</p>
+          <h1 data-reveal>What the store owner sees after launch.</h1>
+        </div>
+      </section>
+
+      <section class="section dark">
+        <div class="section-inner">
+          <div class="dashboard-shell" data-reveal>
+            <aside class="dashboard-side">
+              <img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" />
+              <nav><span>Overview</span><span>Orders</span><span>Inventory</span><span>Customers</span><span>Promos</span></nav>
+            </aside>
+            <div class="dashboard-main">
+              <div class="dashboard-top"><div class="dashboard-copy"><p class="eyebrow">Back office</p><h2>Orders, stock, and campaigns.</h2><p>This screen shows the backend product thinking that would sit behind a real e-commerce website.</p></div><button class="button pink" data-demo data-demo-title="Report export demo">Export report</button></div>
+              <div class="metric-grid"><div class="metric-card"><strong>$8.4k</strong><p>Weekly revenue</p></div><div class="metric-card"><strong>142</strong><p>Orders open</p></div><div class="metric-card"><strong>17</strong><p>Low stock items</p></div></div>
+              <div class="inventory-list"><div class="inventory-row"><span>Low stock</span><p>Lakeside linen throw</p><strong>8 left</strong></div><div class="inventory-row"><span>Fulfill</span><p>Order #1042 to Vancouver</p><strong>Today</strong></div><div class="inventory-row"><span>Customer</span><p>Repeat buyer segment</p><strong>312</strong></div><div class="inventory-row"><span>Campaign</span><p>Friday maker collection</p><strong>Ready</strong></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /><p>Merchant dashboard concept for a full-stack e-commerce project.</p></div><nav class="footer-nav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="checkout.html">Checkout</a><a href="account.html">Account</a></nav><div class="footer-cta"><a class="button lime" href="shop.html">Shop demo</a><span class="footer-small">Portfolio demo.</span></div></div></footer>
+    <div class="modal" data-modal><div class="modal-card"><p class="eyebrow">Demo state</p><h3 data-modal-title>Portfolio demo</h3><p data-modal-text>This is a portfolio interaction.</p><button class="button blue" data-modal-close>Close</button></div></div><script src="script.js"></script>
+  </body>
+</html>

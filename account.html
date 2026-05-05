@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Account & Orders | Mosaic Goods Market</title>
+    <meta name="description" content="Customer account and order-tracking concept for Mosaic Goods Market, a fictional Canadian e-commerce portfolio project." />
+    <link rel="icon" href="assets/mosaic-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><a class="brand-link" href="index.html"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /></a><nav class="desktop-nav"><a href="shop.html" data-page="shop.html">Shop</a><a href="product.html" data-page="product.html">Featured</a><a href="checkout.html" data-page="checkout.html">Checkout</a><a href="account.html" data-page="account.html">Account</a><a href="dashboard.html" data-page="dashboard.html">Dashboard</a></nav><a class="cart-button" href="checkout.html"><span>Cart</span><b class="cart-count" data-cart-count>3</b></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button></header>
+    <aside class="mobile-menu" data-mobile-menu><nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Featured</a><a href="checkout.html">Checkout</a><a href="account.html">Account</a><a href="dashboard.html">Dashboard</a></nav><p>Customer account UX for order status, saved details, loyalty credit, and reorder paths.</p></aside>
+
+    <main>
+      <section class="hero">
+        <div class="section-inner">
+          <p class="eyebrow" data-reveal>Customer account</p>
+          <h1 data-reveal>Orders feel calmer when buyers know what is next.</h1>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="section-inner account-layout">
+          <article class="account-card" data-reveal>
+            <p class="eyebrow">Member profile</p>
+            <h2>Hi Amara, your order is moving.</h2>
+            <p>A real store needs account screens that reduce support messages: order status, delivery timing, saved details, returns, loyalty credit, and smart reorders.</p>
+            <div class="account-strip">
+              <div><span>Store credit</span><strong>$18</strong></div>
+              <div><span>Orders</span><strong>7</strong></div>
+              <div><span>Saved address</span><strong>BC</strong></div>
+            </div>
+          </article>
+
+          <aside class="order-card" data-reveal>
+            <p class="eyebrow">Order #1042</p>
+            <h3>Arrives Friday</h3>
+            <p>Production logic could connect carrier tracking, returns, email receipts, loyalty, and support tickets.</p>
+            <button class="button blue" data-demo data-demo-title="Tracking demo" data-demo-text="Tracking is mocked for the portfolio. A live store would connect shipping carriers, customer emails, order records, and return windows.">Track package</button>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-inner">
+          <div class="section-heading" data-reveal>
+            <div><p class="eyebrow">Order timeline</p><h2>Support-ready status design.</h2></div>
+            <p>Clear states keep customers informed and give the merchant a real workflow behind every order.</p>
+          </div>
+          <div class="timeline-list">
+            <div class="timeline-row" data-reveal><span class="timeline-dot"></span><p>Order received and payment authorized</p><strong>Done</strong></div>
+            <div class="timeline-row" data-reveal><span class="timeline-dot"></span><p>Items reserved from available inventory</p><strong>Done</strong></div>
+            <div class="timeline-row" data-reveal><span class="timeline-dot"></span><p>Packing label created for Vancouver delivery</p><strong>Today</strong></div>
+            <div class="timeline-row" data-reveal><span class="timeline-dot"></span><p>Delivery notification and reorder reminder scheduled</p><strong>Next</strong></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /><p>Customer account and order-tracking UX for a portfolio-safe e-commerce project.</p></div><nav class="footer-nav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="checkout.html">Checkout</a><a href="dashboard.html">Dashboard</a></nav><div class="footer-cta"><a class="button lime" href="shop.html">Shop demo</a><span class="footer-small">Portfolio demo.</span></div></div></footer>
+    <div class="modal" data-modal><div class="modal-card"><p class="eyebrow">Demo state</p><h3 data-modal-title>Portfolio demo</h3><p data-modal-text>This is a portfolio interaction.</p><button class="button blue" data-modal-close>Close</button></div></div><script src="script.js"></script>
+  </body>
+</html>

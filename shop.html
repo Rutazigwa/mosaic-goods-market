@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop | Mosaic Goods Market</title>
+    <meta name="description" content="Shop page for Mosaic Goods Market, a fictional Canadian e-commerce portfolio project." />
+    <link rel="icon" href="assets/mosaic-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><a class="brand-link" href="index.html"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /></a><nav class="desktop-nav"><a href="shop.html" data-page="shop.html">Shop</a><a href="product.html" data-page="product.html">Featured</a><a href="checkout.html" data-page="checkout.html">Checkout</a><a href="account.html" data-page="account.html">Account</a><a href="dashboard.html" data-page="dashboard.html">Dashboard</a></nav><a class="cart-button" href="checkout.html"><span>Cart</span><b class="cart-count" data-cart-count>3</b></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button></header>
+    <aside class="mobile-menu" data-mobile-menu><nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Featured</a><a href="checkout.html">Checkout</a><a href="account.html">Account</a><a href="dashboard.html">Dashboard</a></nav><p>Browse by category, add products, and see how an e-commerce grid can be structured.</p></aside>
+
+    <main>
+      <section class="hero">
+        <div class="section-inner">
+          <p class="eyebrow" data-reveal>Shop collection</p>
+          <h1 data-reveal>Products with clear paths to cart.</h1>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="section-inner shop-layout">
+          <aside class="filter-panel" data-reveal>
+            <button class="filter-button is-active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="home">Home</button>
+            <button class="filter-button" data-filter="pantry">Pantry</button>
+            <button class="filter-button" data-filter="desk">Desk</button>
+          </aside>
+          <div class="product-grid">
+            <article class="product-card" data-category="home" data-reveal><div class="product-media"><img src="https://images.unsplash.com/photo-1519710164239-da123dc03ef4?auto=format&fit=crop&w=900&q=80" alt="Linen throw blanket" /><span class="badge">New</span></div><div class="product-copy"><h3>Lakeside linen throw</h3><p>Washed cotton-linen blanket for cool Canadian evenings.</p><div class="product-meta"><span class="price">$86</span><button class="add-button" data-add="Lakeside linen throw" data-price="86">Add</button></div></div></article>
+            <article class="product-card" data-category="pantry" data-reveal><div class="product-media"><img src="https://images.unsplash.com/photo-1611854779393-1b2da9d400fe?auto=format&fit=crop&w=900&q=80" alt="Coffee bag and cup" /><span class="badge">Roast</span></div><div class="product-copy"><h3>North roast coffee</h3><p>Small-batch whole bean coffee from a Canadian roaster.</p><div class="product-meta"><span class="price">$24</span><button class="add-button" data-add="North roast coffee" data-price="24">Add</button></div></div></article>
+            <article class="product-card" data-category="desk" data-reveal><div class="product-media"><img src="https://images.unsplash.com/photo-1516321497487-e288fb19713f?auto=format&fit=crop&w=900&q=80" alt="Notebook and workspace items" /><span class="badge">Desk</span></div><div class="product-copy"><h3>Studio planning set</h3><p>Notebook, weekly planner, and pencil kit for focused work.</p><div class="product-meta"><span class="price">$42</span><button class="add-button" data-add="Studio planning set" data-price="42">Add</button></div></div></article>
+            <article class="product-card" data-category="home" data-reveal><div class="product-media"><img src="https://images.unsplash.com/photo-1618220179428-22790b461013?auto=format&fit=crop&w=900&q=80" alt="Modern home decor" /><span class="badge">Home</span></div><div class="product-copy"><h3>Clay shelf vessel</h3><p>Hand-finished ceramic piece for shelves, tables, and styling.</p><div class="product-meta"><span class="price">$58</span><button class="add-button" data-add="Clay shelf vessel" data-price="58">Add</button></div></div></article>
+            <article class="product-card" data-category="pantry" data-reveal><div class="product-media"><img src="https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=80" alt="Bottle of maple syrup" /><span class="badge">Local</span></div><div class="product-copy"><h3>Maple breakfast box</h3><p>Giftable pantry set with maple syrup, oats, and jam.</p><div class="product-meta"><span class="price">$64</span><button class="add-button" data-add="Maple breakfast box" data-price="64">Add</button></div></div></article>
+            <article class="product-card" data-category="desk" data-reveal><div class="product-media"><img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=900&q=80" alt="Desk lamp and workspace" /><span class="badge">Work</span></div><div class="product-copy"><h3>Focus desk lamp</h3><p>Warm LED lamp with a small footprint for home offices.</p><div class="product-meta"><span class="price">$118</span><button class="add-button" data-add="Focus desk lamp" data-price="118">Add</button></div></div></article>
+          </div>
+          <aside class="cart-panel" data-reveal><p class="eyebrow">Cart preview</p><div class="cart-line"><span>Linen throw</span><b>$86</b></div><div class="cart-line"><span>North roast</span><b>$24</b></div><div class="cart-line"><span>Planner set</span><b>$42</b></div><div class="cart-total"><span>Total</span><strong data-cart-total>$168</strong></div><a class="button lime" href="checkout.html">Checkout demo</a></aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /><p>Shop grid and cart interaction for a portfolio-safe e-commerce project.</p></div><nav class="footer-nav"><a href="index.html">Home</a><a href="checkout.html">Checkout</a><a href="account.html">Account</a><a href="dashboard.html">Dashboard</a></nav><div class="footer-cta"><a class="button lime" href="checkout.html">Checkout demo</a><span class="footer-small">Portfolio demo.</span></div></div></footer>
+    <div class="modal" data-modal><div class="modal-card"><p class="eyebrow">Demo state</p><h3 data-modal-title>Portfolio demo</h3><p data-modal-text>This is a portfolio interaction.</p><button class="button blue" data-modal-close>Close</button></div></div><script src="script.js"></script>
+  </body>
+</html>

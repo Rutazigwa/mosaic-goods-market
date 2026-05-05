@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Checkout | Mosaic Goods Market</title>
+    <meta name="description" content="Checkout demo for Mosaic Goods Market, a fictional Canadian e-commerce portfolio project." />
+    <link rel="icon" href="assets/mosaic-mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><a class="brand-link" href="index.html"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /></a><nav class="desktop-nav"><a href="shop.html" data-page="shop.html">Shop</a><a href="product.html" data-page="product.html">Featured</a><a href="checkout.html" data-page="checkout.html">Checkout</a><a href="account.html" data-page="account.html">Account</a><a href="dashboard.html" data-page="dashboard.html">Dashboard</a></nav><a class="cart-button" href="checkout.html"><span>Cart</span><b class="cart-count" data-cart-count>3</b></a><button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" data-menu-toggle><span></span><span></span><span></span></button></header>
+    <aside class="mobile-menu" data-mobile-menu><nav><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="product.html">Featured</a><a href="checkout.html">Checkout</a><a href="account.html">Account</a><a href="dashboard.html">Dashboard</a></nav><p>Checkout demo with portfolio-safe payment messaging and full-stack planning.</p></aside>
+
+    <main>
+      <section class="hero">
+        <div class="section-inner">
+          <p class="eyebrow" data-reveal>Checkout demo</p>
+          <h1 data-reveal>Clear cart, safer checkout, better follow-up.</h1>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-inner checkout-layout">
+          <article class="form-card" data-reveal>
+            <p class="eyebrow">Customer details</p>
+            <h2>Finish the order.</h2>
+            <p>This checkout is intentionally disabled because it was built for a portfolio. A real build would connect payment, taxes, shipping rates, order records, and confirmation emails.</p>
+            <form class="form-grid" data-demo-form data-demo-title="Checkout paused" data-demo-text="This portfolio checkout is not connected to payments. A production e-commerce build would handle payment authorization, tax, shipping labels, inventory decrementing, receipts, and customer notifications.">
+              <label>Email<input placeholder="customer@example.com" /></label>
+              <label>Phone<input placeholder="(604) 555-0198" /></label>
+              <label class="full">Address<input placeholder="123 Market Street, Vancouver, BC" /></label>
+              <label>Shipping<select><option>Canada standard - $16</option><option>Local pickup - free</option><option>Express - $28</option></select></label>
+              <label>Gift note<input placeholder="Optional gift message" /></label>
+              <div class="form-actions full"><button class="button blue" type="submit">Place demo order</button><button class="button ghost" type="button" data-demo data-demo-title="Payment disabled" data-demo-text="Payment is disabled for portfolio safety. The real version could use Stripe, Shopify, or a custom payment provider depending on the client's stack.">Payment info</button></div>
+            </form>
+          </article>
+
+          <aside class="receipt-card" data-reveal>
+            <p class="eyebrow">Order summary</p>
+            <h3>$168</h3>
+            <div class="cart-line"><span>Lakeside linen throw</span><b>$86</b></div>
+            <div class="cart-line"><span>North roast coffee</span><b>$24</b></div>
+            <div class="cart-line"><span>Studio planning set</span><b>$42</b></div>
+            <div class="cart-line"><span>Shipping</span><b>$16</b></div>
+            <p>Production logic would calculate province taxes, shipping rules, discounts, inventory, and abandoned checkout recovery.</p>
+          </aside>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="footer-inner"><div class="footer-brand"><img src="assets/mosaic-logo.svg" alt="Mosaic Goods Market" /><p>Checkout and payment-state UX for an e-commerce portfolio project.</p></div><nav class="footer-nav"><a href="index.html">Home</a><a href="shop.html">Shop</a><a href="account.html">Account</a><a href="dashboard.html">Dashboard</a></nav><div class="footer-cta"><a class="button lime" href="dashboard.html">View dashboard</a><span class="footer-small">Portfolio demo.</span></div></div></footer>
+    <div class="modal" data-modal><div class="modal-card"><p class="eyebrow">Demo state</p><h3 data-modal-title>Portfolio demo</h3><p data-modal-text>This is a portfolio interaction.</p><button class="button blue" data-modal-close>Close</button></div></div><script src="script.js"></script>
+  </body>
+</html>
